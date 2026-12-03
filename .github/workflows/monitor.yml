@@ -2,14 +2,13 @@
 name: Messenger Monitor
 
 'on':
-  push:
-    branches:
-      - main
+  schedule:
+    - cron: '17,47 * * * *'
   workflow_dispatch:
 
 jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - name: Prueba
-        run: echo "GitHub funciona correctamente"
+      - name: Verificar programacion
+        run: echo "La revision programada funciona"
