@@ -1,13 +1,9 @@
-name: Messenger Monitor
+Pega únicamente esto:
 
-on:
-  schedule:
-    - cron: "17,47 * * * *"
-  workflow_dispatch:
+name: Prueba
 
 jobs:
-  hourly-check:
+  test:
     runs-on: ubuntu-latest
     steps:
-      - name: Verify scheduled execution
-        run: echo "Messenger monitor is running"
+      - run: echo "Funciona"
