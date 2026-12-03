@@ -1,0 +1,12 @@
+
+name: Messenger Monitor
+
+'on':
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Prueba
+        run: echo "GitHub funciona correctamente"
