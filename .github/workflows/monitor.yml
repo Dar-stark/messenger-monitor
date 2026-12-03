@@ -3,7 +3,7 @@ name: Messenger Monitor
 
 on:
   schedule:
-- cron: '17,47 * * * *'
+    - cron: "17,47 * * * *"
   workflow_dispatch:
 
 jobs:
@@ -11,6 +11,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Verify scheduled execution
-        run: |
-          echo "Messenger monitor is running"
-          echo "Execution time: $(date -u)"
+        run: echo "Messenger monitor is running"
